@@ -16,6 +16,7 @@ TA-JUDUL2/
 ├── web.png
 ├── donsal.png
 ├── bahasaku.png
+├── riwayat commit.png
 ├── cv/            *(kosong / placeholder)*
 └── certificates/  *(kosong / placeholder)*
 
@@ -25,7 +26,7 @@ TA-JUDUL2/
 
 ## ⚙️ Cara Pembuatan & Workflow Git
 
-### **1. Konfigurasi Git (cukup sekali dilakukan di laptop)**
+### **1. Konfigurasi Git**
 ```bash
 git config --global user.name "Dara Ayu Rahmadilla"
 git config --global user.email "daraayurd@gmail.com"
@@ -38,8 +39,6 @@ git config --list
 mkdir TA-JUDUL2
 cd TA-JUDUL2
 ```
-
-(Salin file `index.html`, `style.css`, serta gambar-gambar ke dalam folder ini)
 
 ### **3. Inisialisasi Git**
 
@@ -83,9 +82,9 @@ git commit -m "Add Contact and Footer section"
 git branch feature-styling
 git checkout feature-styling
 
-# (Edit file style.css, menambahkan warna, hover, layout)
+# (Edit file style.css, mengubah background)
 git add style.css
-git commit -m "Enhance styling: update colors, layout, and hover effects"
+git commit -m "Enhance styling: change color background"
 ```
 
 ### **7. Kembali ke branch utama dan merge**
@@ -112,7 +111,7 @@ git log --graph --oneline
 
 ---
 
-## 💻 Cara Menjalankan Website
+## Cara Menjalankan Website
 
 1. Clone repository:
 
@@ -131,7 +130,7 @@ git log --graph --oneline
 
 ---
 
-## 🌿 Branching & Merging
+## Branching & Merging
 
 | Branch              | Fungsi                                           |
 | ------------------- | ------------------------------------------------ |
@@ -142,16 +141,15 @@ Setelah styling selesai dan telah diuji, branch `feature-styling` di-merge ke `m
 
 ---
 
-## ✨ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 * HTML5
 * CSS3
 * Git & GitHub
-* VS Code / Code Editor
+* VS Code
 
 ---
 
-## 👩‍💻 Author
+## Author
 **Dara Ayu Rahmadilla**
 Tugas Akhir – Praktikum Pemrograman Web
-Mau langsung aku bantu upload juga?
