@@ -79,7 +79,7 @@
     </div>
   </header>
 
-    <!-- ABOUT -->
+  <!-- ABOUT -->
   <main>
     <section id="about" class="section container hidden">
       <div class="section-head">
@@ -126,7 +126,7 @@
       </div>
     </section>
 
-    <!-- EDUCATION & EXPERIENCE -->
+<!-- EDUCATION & EXPERIENCE -->
 <section id="education" class="section alt hidden">
   <div class="container">
     <div class="section-head">
@@ -241,3 +241,65 @@
     </div>
   </div>
 </section>
+
+<!-- CONTACT -->
+<section id="contact" class="section container hidden">
+  <div class="section-head">
+    <h2>Contact</h2>
+    <p class="muted">Mari terhubung — saya terbSuka untuk kolaborasi akademik dan proyek</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h4>Email</h4>
+      <p><a href="mailto:daraayurd@gmail.com">daraayurd@gmail.com</a></p>
+    </div>
+    <div class="contact-card">
+      <h4>GitHub</h4>
+      <p><a href="https://github.com/DaraAyuRahmadilla" target="_blank" rel="noopener">github.com/DaraAyuRahmadilla</a></p>
+    </div>
+    <div class="contact-card">
+      <h4>LinkedIn</h4>
+      <p><a href="https://www.linkedin.com/in/dara-ayu-rahmadilla-991aa2293" target="_blank" rel="noopener">linkedin.com/in/dara-ayu-rahmadilla-991aa2293</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Designed &amp; Developed by <strong>Dara Ayu Rahmadilla</strong> — © 2025</p>
+    <p class="small">
+      Repo: <a href="https://github.com/DaraAyuRahmadilla" target="_blank" rel="noopener">
+      github.com/DaraAyuRahmadilla</a>
+    </p>
+</footer>
+
+<script>
+  const sections = document.querySelectorAll("main section");
+  const links = document.querySelectorAll(".nav-links a");
+  const hero = document.getElementById("home");
+  sections.forEach(sec => sec.classList.add("hidden"));
+  hero.classList.remove("hidden");
+
+  links.forEach(link => {
+    link.addEventListener("click", e => {
+      e.preventDefault();
+      const targetId = link.getAttribute("href").substring(1);
+      sections.forEach(sec => sec.classList.add("hidden"));
+      hero.classList.add("hidden");
+
+      if (targetId === "home") {
+        hero.classList.remove("hidden");
+      } else {
+        const target = document.getElementById(targetId);
+        if (target) target.classList.remove("hidden");
+      }
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+</script>
+</body>
+</html>
